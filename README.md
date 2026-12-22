@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/jaivardhan2409/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/jaivardhan2409/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/jaivardhan2409/leetcode/tree/master/0506-relative-ranks) |
+| [0992-subarrays-with-k-different-integers](https://github.com/jaivardhan2409/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/jaivardhan2409/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1642-furthest-building-you-can-reach](https://github.com/jaivardhan2409/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jaivardhan2409/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -52,10 +53,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/jaivardhan2409/leetcode/tree/master/0268-missing-number) |
+| [0992-subarrays-with-k-different-integers](https://github.com/jaivardhan2409/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jaivardhan2409/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
 |  |
 | ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/jaivardhan2409/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/jaivardhan2409/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jaivardhan2409/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
@@ -142,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/jaivardhan2409/leetcode/tree/master/0226-invert-binary-tree) |
+## Counting
+|  |
+| ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/jaivardhan2409/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 <!---LeetCode Topics End-->
